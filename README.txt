@@ -1,6 +1,5 @@
-32998 .NET Application Development - Assignment 2  
 Lawyer Case Management System  
-Team Members: Yuhan Sun - 25168360, Zhonghe Wang - 25744879  
+Team Members: Yuhan Sun, Zhonghe Wang  
 
 1. Project Overview  
 This project aims to develop a case management system for law firms to help lawyers efficiently view, search, edit, and record case information, with all actions logged automatically.  
