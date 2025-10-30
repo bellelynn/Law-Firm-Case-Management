@@ -1,0 +1,764 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B285F83D-BA6A-45B7-ADE7-C929FAD10B7F}|LawyerCaseManagement\\LawyerCaseManagement.csproj|e:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 application development with .net .net application development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\lawyercasemanagement(2)\\lawyercasemanagement\\lawyercasemanagement\\data\\lawyers.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{B285F83D-BA6A-45B7-ADE7-C929FAD10B7F}|LawyerCaseManagement\\LawyerCaseManagement.csproj|solutionrelative:lawyercasemanagement\\data\\lawyers.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B285F83D-BA6A-45B7-ADE7-C929FAD10B7F}|LawyerCaseManagement\\LawyerCaseManagement.csproj|e:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 application development with .net .net application development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\lawyercasemanagement(2)\\lawyercasemanagement\\lawyercasemanagement\\data\\cases.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{B285F83D-BA6A-45B7-ADE7-C929FAD10B7F}|LawyerCaseManagement\\LawyerCaseManagement.csproj|solutionrelative:lawyercasemanagement\\data\\cases.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B285F83D-BA6A-45B7-ADE7-C929FAD10B7F}|LawyerCaseManagement\\LawyerCaseManagement.csproj|e:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 application development with .net .net application development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\lawyercasemanagement(2)\\lawyercasemanagement\\lawyercasemanagement\\data\\activity_logs.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{B285F83D-BA6A-45B7-ADE7-C929FAD10B7F}|LawyerCaseManagement\\LawyerCaseManagement.csproj|solutionrelative:lawyercasemanagement\\data\\activity_logs.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B285F83D-BA6A-45B7-ADE7-C929FAD10B7F}|LawyerCaseManagement\\LawyerCaseManagement.csproj|e:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 application development with .net .net application development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\lawyercasemanagement(2)\\lawyercasemanagement\\lawyercasemanagement\\services\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B285F83D-BA6A-45B7-ADE7-C929FAD10B7F}|LawyerCaseManagement\\LawyerCaseManagement.csproj|solutionrelative:lawyercasemanagement\\services\\genericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B285F83D-BA6A-45B7-ADE7-C929FAD10B7F}|LawyerCaseManagement\\LawyerCaseManagement.csproj|e:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 application development with .net .net application development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\lawyercasemanagement(2)\\lawyercasemanagement\\lawyercasemanagement\\views\\casedetailsview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B285F83D-BA6A-45B7-ADE7-C929FAD10B7F}|LawyerCaseManagement\\LawyerCaseManagement.csproj|solutionrelative:lawyercasemanagement\\views\\casedetailsview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B285F83D-BA6A-45B7-ADE7-C929FAD10B7F}|LawyerCaseManagement\\LawyerCaseManagement.csproj|e:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 application development with .net .net application development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\lawyercasemanagement(2)\\lawyercasemanagement\\lawyercasemanagement\\views\\createcaseview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B285F83D-BA6A-45B7-ADE7-C929FAD10B7F}|LawyerCaseManagement\\LawyerCaseManagement.csproj|solutionrelative:lawyercasemanagement\\views\\createcaseview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B285F83D-BA6A-45B7-ADE7-C929FAD10B7F}|LawyerCaseManagement\\LawyerCaseManagement.csproj|e:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 application development with .net .net application development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\lawyercasemanagement(2)\\lawyercasemanagement\\lawyercasemanagement\\views\\activitylogview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B285F83D-BA6A-45B7-ADE7-C929FAD10B7F}|LawyerCaseManagement\\LawyerCaseManagement.csproj|solutionrelative:lawyercasemanagement\\views\\activitylogview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B285F83D-BA6A-45B7-ADE7-C929FAD10B7F}|LawyerCaseManagement\\LawyerCaseManagement.csproj|e:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 application development with .net .net application development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\lawyercasemanagement(2)\\lawyercasemanagement\\lawyercasemanagement\\views\\editcaseview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B285F83D-BA6A-45B7-ADE7-C929FAD10B7F}|LawyerCaseManagement\\LawyerCaseManagement.csproj|solutionrelative:lawyercasemanagement\\views\\editcaseview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B285F83D-BA6A-45B7-ADE7-C929FAD10B7F}|LawyerCaseManagement\\LawyerCaseManagement.csproj|e:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 application development with .net .net application development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\lawyercasemanagement(2)\\lawyercasemanagement\\lawyercasemanagement\\views\\editcaseview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B285F83D-BA6A-45B7-ADE7-C929FAD10B7F}|LawyerCaseManagement\\LawyerCaseManagement.csproj|solutionrelative:lawyercasemanagement\\views\\editcaseview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B839D3B-86BC-4E84-8B63-AA6A02F09B64}|LawyerCaseManagement.Test\\LawyerCaseManagement.Test.csproj|e:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 application development with .net .net application development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\lawyercasemanagement(2)\\lawyercasemanagement\\lawyercasemanagement.test\\caseservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B839D3B-86BC-4E84-8B63-AA6A02F09B64}|LawyerCaseManagement.Test\\LawyerCaseManagement.Test.csproj|solutionrelative:lawyercasemanagement.test\\caseservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B839D3B-86BC-4E84-8B63-AA6A02F09B64}|LawyerCaseManagement.Test\\LawyerCaseManagement.Test.csproj|e:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 application development with .net .net application development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\lawyercasemanagement(2)\\lawyercasemanagement\\lawyercasemanagement.test\\casemodeltests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B839D3B-86BC-4E84-8B63-AA6A02F09B64}|LawyerCaseManagement.Test\\LawyerCaseManagement.Test.csproj|solutionrelative:lawyercasemanagement.test\\casemodeltests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B839D3B-86BC-4E84-8B63-AA6A02F09B64}|LawyerCaseManagement.Test\\LawyerCaseManagement.Test.csproj|e:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 application development with .net .net application development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\lawyercasemanagement(2)\\lawyercasemanagement\\lawyercasemanagement.test\\authenticationservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B839D3B-86BC-4E84-8B63-AA6A02F09B64}|LawyerCaseManagement.Test\\LawyerCaseManagement.Test.csproj|solutionrelative:lawyercasemanagement.test\\authenticationservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B839D3B-86BC-4E84-8B63-AA6A02F09B64}|LawyerCaseManagement.Test\\LawyerCaseManagement.Test.csproj|e:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 application development with .net .net application development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\lawyercasemanagement(2)\\lawyercasemanagement\\lawyercasemanagement.test\\genericrepositorytests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B839D3B-86BC-4E84-8B63-AA6A02F09B64}|LawyerCaseManagement.Test\\LawyerCaseManagement.Test.csproj|solutionrelative:lawyercasemanagement.test\\genericrepositorytests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B839D3B-86BC-4E84-8B63-AA6A02F09B64}|LawyerCaseManagement.Test\\LawyerCaseManagement.Test.csproj|e:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 application development with .net .net application development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\lawyercasemanagement(2)\\lawyercasemanagement\\lawyercasemanagement.test\\activitylogservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{8B839D3B-86BC-4E84-8B63-AA6A02F09B64}|LawyerCaseManagement.Test\\LawyerCaseManagement.Test.csproj|solutionrelative:lawyercasemanagement.test\\activitylogservicetests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B285F83D-BA6A-45B7-ADE7-C929FAD10B7F}|LawyerCaseManagement\\LawyerCaseManagement.csproj|e:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 application development with .net .net application development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\lawyercasemanagement(2)\\lawyercasemanagement\\lawyercasemanagement\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B285F83D-BA6A-45B7-ADE7-C929FAD10B7F}|LawyerCaseManagement\\LawyerCaseManagement.csproj|solutionrelative:lawyercasemanagement\\mainwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B285F83D-BA6A-45B7-ADE7-C929FAD10B7F}|LawyerCaseManagement\\LawyerCaseManagement.csproj|e:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 application development with .net .net application development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\lawyercasemanagement(2)\\lawyercasemanagement\\lawyercasemanagement\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B285F83D-BA6A-45B7-ADE7-C929FAD10B7F}|LawyerCaseManagement\\LawyerCaseManagement.csproj|solutionrelative:lawyercasemanagement\\assemblyinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B285F83D-BA6A-45B7-ADE7-C929FAD10B7F}|LawyerCaseManagement\\LawyerCaseManagement.csproj|e:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 application development with .net .net application development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\lawyercasemanagement(2)\\lawyercasemanagement\\lawyercasemanagement\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B285F83D-BA6A-45B7-ADE7-C929FAD10B7F}|LawyerCaseManagement\\LawyerCaseManagement.csproj|solutionrelative:lawyercasemanagement\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B285F83D-BA6A-45B7-ADE7-C929FAD10B7F}|LawyerCaseManagement\\LawyerCaseManagement.csproj|e:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 application development with .net .net application development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\lawyercasemanagement(2)\\lawyercasemanagement\\lawyercasemanagement\\views\\mycasesview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B285F83D-BA6A-45B7-ADE7-C929FAD10B7F}|LawyerCaseManagement\\LawyerCaseManagement.csproj|solutionrelative:lawyercasemanagement\\views\\mycasesview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B285F83D-BA6A-45B7-ADE7-C929FAD10B7F}|LawyerCaseManagement\\LawyerCaseManagement.csproj|e:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 application development with .net .net application development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\lawyercasemanagement(2)\\lawyercasemanagement\\lawyercasemanagement\\views\\mycasesview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B285F83D-BA6A-45B7-ADE7-C929FAD10B7F}|LawyerCaseManagement\\LawyerCaseManagement.csproj|solutionrelative:lawyercasemanagement\\views\\mycasesview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B285F83D-BA6A-45B7-ADE7-C929FAD10B7F}|LawyerCaseManagement\\LawyerCaseManagement.csproj|e:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 application development with .net .net application development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\lawyercasemanagement(2)\\lawyercasemanagement\\lawyercasemanagement\\views\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B285F83D-BA6A-45B7-ADE7-C929FAD10B7F}|LawyerCaseManagement\\LawyerCaseManagement.csproj|solutionrelative:lawyercasemanagement\\views\\loginwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B285F83D-BA6A-45B7-ADE7-C929FAD10B7F}|LawyerCaseManagement\\LawyerCaseManagement.csproj|e:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 application development with .net .net application development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\lawyercasemanagement(2)\\lawyercasemanagement\\lawyercasemanagement\\views\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B285F83D-BA6A-45B7-ADE7-C929FAD10B7F}|LawyerCaseManagement\\LawyerCaseManagement.csproj|solutionrelative:lawyercasemanagement\\views\\loginwindow.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B285F83D-BA6A-45B7-ADE7-C929FAD10B7F}|LawyerCaseManagement\\LawyerCaseManagement.csproj|e:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 application development with .net .net application development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\lawyercasemanagement(2)\\lawyercasemanagement\\lawyercasemanagement\\views\\createcaseview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B285F83D-BA6A-45B7-ADE7-C929FAD10B7F}|LawyerCaseManagement\\LawyerCaseManagement.csproj|solutionrelative:lawyercasemanagement\\views\\createcaseview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B285F83D-BA6A-45B7-ADE7-C929FAD10B7F}|LawyerCaseManagement\\LawyerCaseManagement.csproj|e:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 application development with .net .net application development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\lawyercasemanagement(2)\\lawyercasemanagement\\lawyercasemanagement\\views\\casesearchview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B285F83D-BA6A-45B7-ADE7-C929FAD10B7F}|LawyerCaseManagement\\LawyerCaseManagement.csproj|solutionrelative:lawyercasemanagement\\views\\casesearchview.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B285F83D-BA6A-45B7-ADE7-C929FAD10B7F}|LawyerCaseManagement\\LawyerCaseManagement.csproj|e:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 application development with .net .net application development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\lawyercasemanagement(2)\\lawyercasemanagement\\lawyercasemanagement\\views\\casedetailsview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B285F83D-BA6A-45B7-ADE7-C929FAD10B7F}|LawyerCaseManagement\\LawyerCaseManagement.csproj|solutionrelative:lawyercasemanagement\\views\\casedetailsview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B285F83D-BA6A-45B7-ADE7-C929FAD10B7F}|LawyerCaseManagement\\LawyerCaseManagement.csproj|e:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 application development with .net .net application development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\lawyercasemanagement(2)\\lawyercasemanagement\\lawyercasemanagement\\views\\activitylogview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B285F83D-BA6A-45B7-ADE7-C929FAD10B7F}|LawyerCaseManagement\\LawyerCaseManagement.csproj|solutionrelative:lawyercasemanagement\\views\\activitylogview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B285F83D-BA6A-45B7-ADE7-C929FAD10B7F}|LawyerCaseManagement\\LawyerCaseManagement.csproj|e:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 application development with .net .net application development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\lawyercasemanagement(2)\\lawyercasemanagement\\lawyercasemanagement\\services\\caseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B285F83D-BA6A-45B7-ADE7-C929FAD10B7F}|LawyerCaseManagement\\LawyerCaseManagement.csproj|solutionrelative:lawyercasemanagement\\services\\caseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B285F83D-BA6A-45B7-ADE7-C929FAD10B7F}|LawyerCaseManagement\\LawyerCaseManagement.csproj|e:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 application development with .net .net application development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\lawyercasemanagement(2)\\lawyercasemanagement\\lawyercasemanagement\\services\\icaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B285F83D-BA6A-45B7-ADE7-C929FAD10B7F}|LawyerCaseManagement\\LawyerCaseManagement.csproj|solutionrelative:lawyercasemanagement\\services\\icaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B285F83D-BA6A-45B7-ADE7-C929FAD10B7F}|LawyerCaseManagement\\LawyerCaseManagement.csproj|e:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 application development with .net .net application development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\lawyercasemanagement(2)\\lawyercasemanagement\\lawyercasemanagement\\models\\civilcase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B285F83D-BA6A-45B7-ADE7-C929FAD10B7F}|LawyerCaseManagement\\LawyerCaseManagement.csproj|solutionrelative:lawyercasemanagement\\models\\civilcase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B285F83D-BA6A-45B7-ADE7-C929FAD10B7F}|LawyerCaseManagement\\LawyerCaseManagement.csproj|e:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 application development with .net .net application development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\lawyercasemanagement(2)\\lawyercasemanagement\\lawyercasemanagement\\services\\authenticationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B285F83D-BA6A-45B7-ADE7-C929FAD10B7F}|LawyerCaseManagement\\LawyerCaseManagement.csproj|solutionrelative:lawyercasemanagement\\services\\authenticationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B285F83D-BA6A-45B7-ADE7-C929FAD10B7F}|LawyerCaseManagement\\LawyerCaseManagement.csproj|e:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 application development with .net .net application development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\lawyercasemanagement(2)\\lawyercasemanagement\\lawyercasemanagement\\services\\iauthenticationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B285F83D-BA6A-45B7-ADE7-C929FAD10B7F}|LawyerCaseManagement\\LawyerCaseManagement.csproj|solutionrelative:lawyercasemanagement\\services\\iauthenticationservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B285F83D-BA6A-45B7-ADE7-C929FAD10B7F}|LawyerCaseManagement\\LawyerCaseManagement.csproj|e:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 application development with .net .net application development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\lawyercasemanagement(2)\\lawyercasemanagement\\lawyercasemanagement\\data\\filestoragehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B285F83D-BA6A-45B7-ADE7-C929FAD10B7F}|LawyerCaseManagement\\LawyerCaseManagement.csproj|solutionrelative:lawyercasemanagement\\data\\filestoragehelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B285F83D-BA6A-45B7-ADE7-C929FAD10B7F}|LawyerCaseManagement\\LawyerCaseManagement.csproj|e:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 application development with .net .net application development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\lawyercasemanagement(2)\\lawyercasemanagement\\lawyercasemanagement\\models\\activitylog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B285F83D-BA6A-45B7-ADE7-C929FAD10B7F}|LawyerCaseManagement\\LawyerCaseManagement.csproj|solutionrelative:lawyercasemanagement\\models\\activitylog.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B285F83D-BA6A-45B7-ADE7-C929FAD10B7F}|LawyerCaseManagement\\LawyerCaseManagement.csproj|e:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 application development with .net .net application development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\lawyercasemanagement(2)\\lawyercasemanagement\\lawyercasemanagement\\models\\basecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B285F83D-BA6A-45B7-ADE7-C929FAD10B7F}|LawyerCaseManagement\\LawyerCaseManagement.csproj|solutionrelative:lawyercasemanagement\\models\\basecase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B285F83D-BA6A-45B7-ADE7-C929FAD10B7F}|LawyerCaseManagement\\LawyerCaseManagement.csproj|e:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 application development with .net .net application development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\lawyercasemanagement(2)\\lawyercasemanagement\\lawyercasemanagement\\models\\case.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B285F83D-BA6A-45B7-ADE7-C929FAD10B7F}|LawyerCaseManagement\\LawyerCaseManagement.csproj|solutionrelative:lawyercasemanagement\\models\\case.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B285F83D-BA6A-45B7-ADE7-C929FAD10B7F}|LawyerCaseManagement\\LawyerCaseManagement.csproj|e:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 application development with .net .net application development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\lawyercasemanagement(2)\\lawyercasemanagement\\lawyercasemanagement\\models\\casedisplaymodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B285F83D-BA6A-45B7-ADE7-C929FAD10B7F}|LawyerCaseManagement\\LawyerCaseManagement.csproj|solutionrelative:lawyercasemanagement\\models\\casedisplaymodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B285F83D-BA6A-45B7-ADE7-C929FAD10B7F}|LawyerCaseManagement\\LawyerCaseManagement.csproj|e:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 application development with .net .net application development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\lawyercasemanagement(2)\\lawyercasemanagement\\lawyercasemanagement\\models\\criminalcase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B285F83D-BA6A-45B7-ADE7-C929FAD10B7F}|LawyerCaseManagement\\LawyerCaseManagement.csproj|solutionrelative:lawyercasemanagement\\models\\criminalcase.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B285F83D-BA6A-45B7-ADE7-C929FAD10B7F}|LawyerCaseManagement\\LawyerCaseManagement.csproj|e:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 application development with .net .net application development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\lawyercasemanagement(2)\\lawyercasemanagement\\lawyercasemanagement\\models\\lawyer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B285F83D-BA6A-45B7-ADE7-C929FAD10B7F}|LawyerCaseManagement\\LawyerCaseManagement.csproj|solutionrelative:lawyercasemanagement\\models\\lawyer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B285F83D-BA6A-45B7-ADE7-C929FAD10B7F}|LawyerCaseManagement\\LawyerCaseManagement.csproj|e:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 application development with .net .net application development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\lawyercasemanagement(2)\\lawyercasemanagement\\lawyercasemanagement\\services\\iactivitylogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B285F83D-BA6A-45B7-ADE7-C929FAD10B7F}|LawyerCaseManagement\\LawyerCaseManagement.csproj|solutionrelative:lawyercasemanagement\\services\\iactivitylogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B285F83D-BA6A-45B7-ADE7-C929FAD10B7F}|LawyerCaseManagement\\LawyerCaseManagement.csproj|e:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 application development with .net .net application development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\lawyercasemanagement(2)\\lawyercasemanagement\\lawyercasemanagement\\services\\activitylogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B285F83D-BA6A-45B7-ADE7-C929FAD10B7F}|LawyerCaseManagement\\LawyerCaseManagement.csproj|solutionrelative:lawyercasemanagement\\services\\activitylogservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B285F83D-BA6A-45B7-ADE7-C929FAD10B7F}|LawyerCaseManagement\\LawyerCaseManagement.csproj|e:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 application development with .net .net application development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\lawyercasemanagement(2)\\lawyercasemanagement\\lawyercasemanagement\\views\\casesearchview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B285F83D-BA6A-45B7-ADE7-C929FAD10B7F}|LawyerCaseManagement\\LawyerCaseManagement.csproj|solutionrelative:lawyercasemanagement\\views\\casesearchview.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{8B839D3B-86BC-4E84-8B63-AA6A02F09B64}|LawyerCaseManagement.Test\\LawyerCaseManagement.Test.csproj|e:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 application development with .net .net application development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\lawyercasemanagement(2)\\lawyercasemanagement\\lawyercasemanagement.test\\lawyercasemanagement.test.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{8B839D3B-86BC-4E84-8B63-AA6A02F09B64}|LawyerCaseManagement.Test\\LawyerCaseManagement.Test.csproj|solutionrelative:lawyercasemanagement.test\\lawyercasemanagement.test.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B285F83D-BA6A-45B7-ADE7-C929FAD10B7F}|LawyerCaseManagement\\LawyerCaseManagement.csproj|e:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 application development with .net .net application development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\lawyercasemanagement(2)\\lawyercasemanagement\\lawyercasemanagement\\lawyercasemanagement.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{B285F83D-BA6A-45B7-ADE7-C929FAD10B7F}|LawyerCaseManagement\\LawyerCaseManagement.csproj|solutionrelative:lawyercasemanagement\\lawyercasemanagement.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\z\\Desktop\\LawyerCaseSystem\\LawyerCaseSystem\\Tests\\CaseServiceTests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\z\\Desktop\\LawyerCaseSystem\\LawyerCaseSystem\\Tests\\AuthServiceTests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\z\\Desktop\\LawyerCaseSystem\\LawyerCaseSystem\\Tests\\AuthorizationTests.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\Lenovo\\AppData\\Local\\Temp\\.vsdbgsrc\\b49ace08f4cd26a4f275d628999a0f91ccb8a1892704530d9e6f5bd1284082f1\\ResourcePart.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B285F83D-BA6A-45B7-ADE7-C929FAD10B7F}|LawyerCaseManagement\\LawyerCaseManagement.csproj|e:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 application development with .net .net application development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\lawyercasemanagement(2)\\lawyercasemanagement\\lawyercasemanagement\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B285F83D-BA6A-45B7-ADE7-C929FAD10B7F}|LawyerCaseManagement\\LawyerCaseManagement.csproj|solutionrelative:lawyercasemanagement\\mainwindow.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 100,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 38,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AssemblyInfo.cs",
+              "DocumentMoniker": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement\\AssemblyInfo.cs",
+              "RelativeDocumentMoniker": "LawyerCaseManagement\\AssemblyInfo.cs",
+              "ToolTip": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement\\AssemblyInfo.cs",
+              "RelativeToolTip": "LawyerCaseManagement\\AssemblyInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T09:11:06.932Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "Lawyer.cs",
+              "DocumentMoniker": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement\\Models\\Lawyer.cs",
+              "RelativeDocumentMoniker": "LawyerCaseManagement\\Models\\Lawyer.cs",
+              "ToolTip": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement\\Models\\Lawyer.cs",
+              "RelativeToolTip": "LawyerCaseManagement\\Models\\Lawyer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T08:09:59.037Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "GenericRepository.cs",
+              "DocumentMoniker": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement\\Services\\GenericRepository.cs",
+              "RelativeDocumentMoniker": "LawyerCaseManagement\\Services\\GenericRepository.cs",
+              "ToolTip": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement\\Services\\GenericRepository.cs",
+              "RelativeToolTip": "LawyerCaseManagement\\Services\\GenericRepository.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAABEAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T05:34:59.315Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 37,
+              "Title": "IActivityLogService.cs",
+              "DocumentMoniker": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement\\Services\\IActivityLogService.cs",
+              "RelativeDocumentMoniker": "LawyerCaseManagement\\Services\\IActivityLogService.cs",
+              "ToolTip": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement\\Services\\IActivityLogService.cs",
+              "RelativeToolTip": "LawyerCaseManagement\\Services\\IActivityLogService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T06:25:42.265Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "CivilCase.cs",
+              "DocumentMoniker": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement\\Models\\CivilCase.cs",
+              "RelativeDocumentMoniker": "LawyerCaseManagement\\Models\\CivilCase.cs",
+              "ToolTip": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement\\Models\\CivilCase.cs",
+              "RelativeToolTip": "LawyerCaseManagement\\Models\\CivilCase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T05:35:58.806Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "CriminalCase.cs",
+              "DocumentMoniker": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement\\Models\\CriminalCase.cs",
+              "RelativeDocumentMoniker": "LawyerCaseManagement\\Models\\CriminalCase.cs",
+              "ToolTip": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement\\Models\\CriminalCase.cs",
+              "RelativeToolTip": "LawyerCaseManagement\\Models\\CriminalCase.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T05:36:35.09Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "CaseDisplayModel.cs",
+              "DocumentMoniker": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement\\Models\\CaseDisplayModel.cs",
+              "RelativeDocumentMoniker": "LawyerCaseManagement\\Models\\CaseDisplayModel.cs",
+              "ToolTip": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement\\Models\\CaseDisplayModel.cs",
+              "RelativeToolTip": "LawyerCaseManagement\\Models\\CaseDisplayModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T04:57:37.192Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "Case.cs",
+              "DocumentMoniker": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement\\Models\\Case.cs",
+              "RelativeDocumentMoniker": "LawyerCaseManagement\\Models\\Case.cs",
+              "ToolTip": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement\\Models\\Case.cs",
+              "RelativeToolTip": "LawyerCaseManagement\\Models\\Case.cs",
+              "ViewState": "AgIAACgAAAAAAAAAAAAqwDIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T05:41:10.392Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "BaseCase.cs",
+              "DocumentMoniker": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement\\Models\\BaseCase.cs",
+              "RelativeDocumentMoniker": "LawyerCaseManagement\\Models\\BaseCase.cs",
+              "ToolTip": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement\\Models\\BaseCase.cs",
+              "RelativeToolTip": "LawyerCaseManagement\\Models\\BaseCase.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAA1wBoAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T05:47:32.219Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "IAuthenticationService.cs",
+              "DocumentMoniker": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement\\Services\\IAuthenticationService.cs",
+              "RelativeDocumentMoniker": "LawyerCaseManagement\\Services\\IAuthenticationService.cs",
+              "ToolTip": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement\\Services\\IAuthenticationService.cs",
+              "RelativeToolTip": "LawyerCaseManagement\\Services\\IAuthenticationService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T06:13:00.708Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ICaseService.cs",
+              "DocumentMoniker": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement\\Services\\ICaseService.cs",
+              "RelativeDocumentMoniker": "LawyerCaseManagement\\Services\\ICaseService.cs",
+              "ToolTip": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement\\Services\\ICaseService.cs",
+              "RelativeToolTip": "LawyerCaseManagement\\Services\\ICaseService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAYAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T01:10:37.25Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "FileStorageHelper.cs",
+              "DocumentMoniker": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement\\Data\\FileStorageHelper.cs",
+              "RelativeDocumentMoniker": "LawyerCaseManagement\\Data\\FileStorageHelper.cs",
+              "ToolTip": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement\\Data\\FileStorageHelper.cs",
+              "RelativeToolTip": "LawyerCaseManagement\\Data\\FileStorageHelper.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T06:29:16.275Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ActivityLogServiceTests.cs",
+              "DocumentMoniker": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement.Test\\ActivityLogServiceTests.cs",
+              "RelativeDocumentMoniker": "LawyerCaseManagement.Test\\ActivityLogServiceTests.cs",
+              "ToolTip": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement.Test\\ActivityLogServiceTests.cs",
+              "RelativeToolTip": "LawyerCaseManagement.Test\\ActivityLogServiceTests.cs",
+              "ViewState": "AgIAAH4AAAAAAAAAAAAowOIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T06:11:46.375Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AuthenticationServiceTests.cs",
+              "DocumentMoniker": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement.Test\\AuthenticationServiceTests.cs",
+              "RelativeDocumentMoniker": "LawyerCaseManagement.Test\\AuthenticationServiceTests.cs",
+              "ToolTip": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement.Test\\AuthenticationServiceTests.cs",
+              "RelativeToolTip": "LawyerCaseManagement.Test\\AuthenticationServiceTests.cs",
+              "ViewState": "AgIAAF4AAAAAAAAAAAAwwGoAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T06:12:38.431Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CaseModelTests.cs",
+              "DocumentMoniker": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement.Test\\CaseModelTests.cs",
+              "RelativeDocumentMoniker": "LawyerCaseManagement.Test\\CaseModelTests.cs",
+              "ToolTip": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement.Test\\CaseModelTests.cs",
+              "RelativeToolTip": "LawyerCaseManagement.Test\\CaseModelTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T06:11:18.829Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "GenericRepositoryTests.cs",
+              "DocumentMoniker": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement.Test\\GenericRepositoryTests.cs",
+              "RelativeDocumentMoniker": "LawyerCaseManagement.Test\\GenericRepositoryTests.cs",
+              "ToolTip": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement.Test\\GenericRepositoryTests.cs",
+              "RelativeToolTip": "LawyerCaseManagement.Test\\GenericRepositoryTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T06:56:19.288Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "CaseServiceTests.cs",
+              "DocumentMoniker": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement.Test\\CaseServiceTests.cs",
+              "RelativeDocumentMoniker": "LawyerCaseManagement.Test\\CaseServiceTests.cs",
+              "ToolTip": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement.Test\\CaseServiceTests.cs",
+              "RelativeToolTip": "LawyerCaseManagement.Test\\CaseServiceTests.cs",
+              "ViewState": "AgIAAOMAAAAAAAAAAAAAAPYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T06:04:16.526Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "MyCasesView.xaml.cs",
+              "DocumentMoniker": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement\\Views\\MyCasesView.xaml.cs",
+              "RelativeDocumentMoniker": "LawyerCaseManagement\\Views\\MyCasesView.xaml.cs",
+              "ToolTip": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement\\Views\\MyCasesView.xaml.cs",
+              "RelativeToolTip": "LawyerCaseManagement\\Views\\MyCasesView.xaml.cs",
+              "ViewState": "AgIAAHQAAAAAAAAAAAAwwIYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T06:08:23.571Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "EditCaseView.xaml.cs",
+              "DocumentMoniker": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement\\Views\\EditCaseView.xaml.cs",
+              "RelativeDocumentMoniker": "LawyerCaseManagement\\Views\\EditCaseView.xaml.cs",
+              "ToolTip": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement\\Views\\EditCaseView.xaml.cs",
+              "RelativeToolTip": "LawyerCaseManagement\\Views\\EditCaseView.xaml.cs",
+              "ViewState": "AgIAAKoAAAAAAAAAAAA3wNIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T06:49:20.055Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "EditCaseView.xaml",
+              "DocumentMoniker": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement\\Views\\EditCaseView.xaml",
+              "RelativeDocumentMoniker": "LawyerCaseManagement\\Views\\EditCaseView.xaml",
+              "ToolTip": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement\\Views\\EditCaseView.xaml",
+              "RelativeToolTip": "LawyerCaseManagement\\Views\\EditCaseView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-19T06:47:00.632Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CreateCaseView.xaml.cs",
+              "DocumentMoniker": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement\\Views\\CreateCaseView.xaml.cs",
+              "RelativeDocumentMoniker": "LawyerCaseManagement\\Views\\CreateCaseView.xaml.cs",
+              "ToolTip": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement\\Views\\CreateCaseView.xaml.cs",
+              "RelativeToolTip": "LawyerCaseManagement\\Views\\CreateCaseView.xaml.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAYwGgAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T06:32:37.567Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "CreateCaseView.xaml",
+              "DocumentMoniker": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement\\Views\\CreateCaseView.xaml",
+              "RelativeDocumentMoniker": "LawyerCaseManagement\\Views\\CreateCaseView.xaml",
+              "ToolTip": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement\\Views\\CreateCaseView.xaml",
+              "RelativeToolTip": "LawyerCaseManagement\\Views\\CreateCaseView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-19T06:31:46.416Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "CaseSearchView.xaml.cs",
+              "DocumentMoniker": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement\\Views\\CaseSearchView.xaml.cs",
+              "RelativeDocumentMoniker": "LawyerCaseManagement\\Views\\CaseSearchView.xaml.cs",
+              "ToolTip": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement\\Views\\CaseSearchView.xaml.cs",
+              "RelativeToolTip": "LawyerCaseManagement\\Views\\CaseSearchView.xaml.cs",
+              "ViewState": "AgIAAAgBAAAAAAAAAAAmwO4AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T04:41:42.461Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "CaseSearchView.xaml",
+              "DocumentMoniker": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement\\Views\\CaseSearchView.xaml",
+              "RelativeDocumentMoniker": "LawyerCaseManagement\\Views\\CaseSearchView.xaml",
+              "ToolTip": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement\\Views\\CaseSearchView.xaml",
+              "RelativeToolTip": "LawyerCaseManagement\\Views\\CaseSearchView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-19T07:20:30.189Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "CaseDetailsView.xaml.cs",
+              "DocumentMoniker": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement\\Views\\CaseDetailsView.xaml.cs",
+              "RelativeDocumentMoniker": "LawyerCaseManagement\\Views\\CaseDetailsView.xaml.cs",
+              "ToolTip": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement\\Views\\CaseDetailsView.xaml.cs",
+              "RelativeToolTip": "LawyerCaseManagement\\Views\\CaseDetailsView.xaml.cs",
+              "ViewState": "AgIAAGEAAAAAAAAAAAAYwGMAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T06:33:53.702Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "ActivityLogView.xaml",
+              "DocumentMoniker": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement\\Views\\ActivityLogView.xaml",
+              "RelativeDocumentMoniker": "LawyerCaseManagement\\Views\\ActivityLogView.xaml",
+              "ToolTip": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement\\Views\\ActivityLogView.xaml",
+              "RelativeToolTip": "LawyerCaseManagement\\Views\\ActivityLogView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-19T06:58:22.949Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ActivityLogView.xaml.cs",
+              "DocumentMoniker": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement\\Views\\ActivityLogView.xaml.cs",
+              "RelativeDocumentMoniker": "LawyerCaseManagement\\Views\\ActivityLogView.xaml.cs",
+              "ToolTip": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement\\Views\\ActivityLogView.xaml.cs",
+              "RelativeToolTip": "LawyerCaseManagement\\Views\\ActivityLogView.xaml.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAYwCoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T06:59:00.15Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "CaseService.cs",
+              "DocumentMoniker": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement\\Services\\CaseService.cs",
+              "RelativeDocumentMoniker": "LawyerCaseManagement\\Services\\CaseService.cs",
+              "ToolTip": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement\\Services\\CaseService.cs",
+              "RelativeToolTip": "LawyerCaseManagement\\Services\\CaseService.cs",
+              "ViewState": "AgIAAMwAAAAAAAAAAAAIwNYAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T01:12:53.825Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "AuthenticationService.cs",
+              "DocumentMoniker": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement\\Services\\AuthenticationService.cs",
+              "RelativeDocumentMoniker": "LawyerCaseManagement\\Services\\AuthenticationService.cs",
+              "ToolTip": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement\\Services\\AuthenticationService.cs",
+              "RelativeToolTip": "LawyerCaseManagement\\Services\\AuthenticationService.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAswCYAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T03:07:36.428Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 38,
+              "Title": "ActivityLogService.cs",
+              "DocumentMoniker": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement\\Services\\ActivityLogService.cs",
+              "RelativeDocumentMoniker": "LawyerCaseManagement\\Services\\ActivityLogService.cs",
+              "ToolTip": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement\\Services\\ActivityLogService.cs",
+              "RelativeToolTip": "LawyerCaseManagement\\Services\\ActivityLogService.cs",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAkwHMAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T06:25:53.5Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "LawyerCaseManagement.Test.csproj",
+              "DocumentMoniker": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement.Test\\LawyerCaseManagement.Test.csproj",
+              "RelativeDocumentMoniker": "LawyerCaseManagement.Test\\LawyerCaseManagement.Test.csproj",
+              "ToolTip": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement.Test\\LawyerCaseManagement.Test.csproj",
+              "RelativeToolTip": "LawyerCaseManagement.Test\\LawyerCaseManagement.Test.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-20T06:02:16.681Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "ActivityLog.cs",
+              "DocumentMoniker": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement\\Models\\ActivityLog.cs",
+              "RelativeDocumentMoniker": "LawyerCaseManagement\\Models\\ActivityLog.cs",
+              "ToolTip": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement\\Models\\ActivityLog.cs",
+              "RelativeToolTip": "LawyerCaseManagement\\Models\\ActivityLog.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T08:17:07.932Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "LoginWindow.xaml.cs",
+              "DocumentMoniker": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement\\Views\\LoginWindow.xaml.cs",
+              "RelativeDocumentMoniker": "LawyerCaseManagement\\Views\\LoginWindow.xaml.cs",
+              "ToolTip": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement\\Views\\LoginWindow.xaml.cs",
+              "RelativeToolTip": "LawyerCaseManagement\\Views\\LoginWindow.xaml.cs",
+              "ViewState": "AgIAADMAAAAAAAAAAAAYwEUAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T06:48:05.665Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "LawyerCaseManagement.csproj",
+              "DocumentMoniker": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement\\LawyerCaseManagement.csproj",
+              "RelativeDocumentMoniker": "LawyerCaseManagement\\LawyerCaseManagement.csproj",
+              "ToolTip": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement\\LawyerCaseManagement.csproj",
+              "RelativeToolTip": "LawyerCaseManagement\\LawyerCaseManagement.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-10-18T09:34:44.971Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "AuthorizationTests.cs",
+              "DocumentMoniker": "C:\\Users\\z\\Desktop\\LawyerCaseSystem\\LawyerCaseSystem\\Tests\\AuthorizationTests.cs",
+              "ToolTip": "C:\\Users\\z\\Desktop\\LawyerCaseSystem\\LawyerCaseSystem\\Tests\\AuthorizationTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T04:20:42.103Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "AuthServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\z\\Desktop\\LawyerCaseSystem\\LawyerCaseSystem\\Tests\\AuthServiceTests.cs",
+              "ToolTip": "C:\\Users\\z\\Desktop\\LawyerCaseSystem\\LawyerCaseSystem\\Tests\\AuthServiceTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T04:21:19.833Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "CaseServiceTests.cs",
+              "DocumentMoniker": "C:\\Users\\z\\Desktop\\LawyerCaseSystem\\LawyerCaseSystem\\Tests\\CaseServiceTests.cs",
+              "ToolTip": "C:\\Users\\z\\Desktop\\LawyerCaseSystem\\LawyerCaseSystem\\Tests\\CaseServiceTests.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-20T04:21:19.921Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "CaseDetailsView.xaml",
+              "DocumentMoniker": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement\\Views\\CaseDetailsView.xaml",
+              "RelativeDocumentMoniker": "LawyerCaseManagement\\Views\\CaseDetailsView.xaml",
+              "ToolTip": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement\\Views\\CaseDetailsView.xaml",
+              "RelativeToolTip": "LawyerCaseManagement\\Views\\CaseDetailsView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-19T06:31:08.425Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "lawyers.txt",
+              "DocumentMoniker": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement\\Data\\lawyers.txt",
+              "RelativeDocumentMoniker": "LawyerCaseManagement\\Data\\lawyers.txt",
+              "ToolTip": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement\\Data\\lawyers.txt",
+              "RelativeToolTip": "LawyerCaseManagement\\Data\\lawyers.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-10-19T03:33:14.296Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "cases.txt",
+              "DocumentMoniker": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement\\Data\\cases.txt",
+              "RelativeDocumentMoniker": "LawyerCaseManagement\\Data\\cases.txt",
+              "ToolTip": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement\\Data\\cases.txt",
+              "RelativeToolTip": "LawyerCaseManagement\\Data\\cases.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-10-19T02:26:09.402Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "MyCasesView.xaml",
+              "DocumentMoniker": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement\\Views\\MyCasesView.xaml",
+              "RelativeDocumentMoniker": "LawyerCaseManagement\\Views\\MyCasesView.xaml",
+              "ToolTip": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement\\Views\\MyCasesView.xaml",
+              "RelativeToolTip": "LawyerCaseManagement\\Views\\MyCasesView.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-18T03:54:32.545Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "LoginWindow.xaml",
+              "DocumentMoniker": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement\\Views\\LoginWindow.xaml",
+              "RelativeDocumentMoniker": "LawyerCaseManagement\\Views\\LoginWindow.xaml",
+              "ToolTip": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement\\Views\\LoginWindow.xaml",
+              "RelativeToolTip": "LawyerCaseManagement\\Views\\LoginWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-18T03:53:08.649Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "activity_logs.txt",
+              "DocumentMoniker": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement\\Data\\activity_logs.txt",
+              "RelativeDocumentMoniker": "LawyerCaseManagement\\Data\\activity_logs.txt",
+              "ToolTip": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement\\Data\\activity_logs.txt",
+              "RelativeToolTip": "LawyerCaseManagement\\Data\\activity_logs.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAABPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2025-10-19T05:38:49.445Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "ResourcePart.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\.vsdbgsrc\\b49ace08f4cd26a4f275d628999a0f91ccb8a1892704530d9e6f5bd1284082f1\\ResourcePart.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\AppData\\Local\\Temp\\.vsdbgsrc\\b49ace08f4cd26a4f275d628999a0f91ccb8a1892704530d9e6f5bd1284082f1\\ResourcePart.cs",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-19T00:31:48.226Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "App.xaml",
+              "DocumentMoniker": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement\\App.xaml",
+              "RelativeDocumentMoniker": "LawyerCaseManagement\\App.xaml",
+              "ToolTip": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement\\App.xaml",
+              "RelativeToolTip": "LawyerCaseManagement\\App.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-18T03:57:42.675Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "MainWindow.xaml",
+              "DocumentMoniker": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement\\MainWindow.xaml",
+              "RelativeDocumentMoniker": "LawyerCaseManagement\\MainWindow.xaml",
+              "ToolTip": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement\\MainWindow.xaml",
+              "RelativeToolTip": "LawyerCaseManagement\\MainWindow.xaml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2025-10-18T03:48:55.218Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "MainWindow.xaml.cs",
+              "DocumentMoniker": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement\\MainWindow.xaml.cs",
+              "RelativeDocumentMoniker": "LawyerCaseManagement\\MainWindow.xaml.cs",
+              "ToolTip": "E:\\\u5B59\u96E8\u6657\\\u8BFE\u4E1A\\\u7814\u7A76\u751F\\\u8BFE\u7A0B\\32998 Application Development with .NET .NET Application Development\\ass 2\\\u6B63\u5F0F\u7248\u672C\\LawyerCaseManagement(2)\\LawyerCaseManagement\\LawyerCaseManagement\\MainWindow.xaml.cs",
+              "RelativeToolTip": "LawyerCaseManagement\\MainWindow.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-18T03:48:49.437Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

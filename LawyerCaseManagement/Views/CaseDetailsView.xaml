@@ -1,0 +1,109 @@
+﻿<Window x:Class="LawyerCaseManagement.Views.CaseDetailsView"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d"
+        Title="Case Management System" Height="550" Width="700"
+        WindowStartupLocation="CenterScreen">
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+            <RowDefinition Height="Auto"/>
+        </Grid.RowDefinitions>
+
+        <!-- Title -->
+        <TextBlock Grid.Row="0" 
+                   Text="Case Details" 
+                   FontSize="24" 
+                   FontWeight="Bold" 
+                   HorizontalAlignment="Center"
+                   Margin="0,0,0,20"/>
+
+        <!-- Detail information -->
+        <ScrollViewer Grid.Row="1" VerticalScrollBarVisibility="Auto">
+            <StackPanel>
+                <!-- Case ID -->
+                <StackPanel Orientation="Horizontal" Margin="0,0,0,10">
+                    <TextBlock Text="Case ID:" FontWeight="Bold" Width="150"/>
+                    <TextBlock x:Name="TxtCaseId"/>
+                </StackPanel>
+
+                <!-- Case Number -->
+                <StackPanel Orientation="Horizontal" Margin="0,0,0,10">
+                    <TextBlock Text="Case Number:" FontWeight="Bold" Width="150"/>
+                    <TextBlock x:Name="TxtCaseNumber"/>
+                </StackPanel>
+
+                <!-- Title -->
+                <StackPanel Orientation="Horizontal" Margin="0,0,0,10">
+                    <TextBlock Text="Title:" FontWeight="Bold" Width="150"/>
+                    <TextBlock x:Name="TxtCaseTitle" TextWrapping="Wrap" Width="500"/>
+                </StackPanel>
+
+                <!-- Case Type -->
+                <StackPanel Orientation="Horizontal" Margin="0,0,0,10">
+                    <TextBlock Text="Case Type:" FontWeight="Bold" Width="150"/>
+                    <TextBlock x:Name="TxtCaseType"/>
+                </StackPanel>
+
+                <!-- Status -->
+                <StackPanel Orientation="Horizontal" Margin="0,0,0,10">
+                    <TextBlock Text="Status:" FontWeight="Bold" Width="150"/>
+                    <TextBlock x:Name="TxtStatus"/>
+                </StackPanel>
+
+                <!-- Lawyer -->
+                <StackPanel Orientation="Horizontal" Margin="0,0,0,10">
+                    <TextBlock Text="Lawyer:" FontWeight="Bold" Width="150"/>
+                    <TextBlock x:Name="TxtLawyer"/>
+                </StackPanel>
+
+                <!-- Created At -->
+                <StackPanel Orientation="Horizontal" Margin="0,0,0,10">
+                    <TextBlock Text="Created At:" FontWeight="Bold" Width="150"/>
+                    <TextBlock x:Name="TxtCreatedAt"/>
+                </StackPanel>
+
+                <!-- Updated At -->
+                <StackPanel Orientation="Horizontal" Margin="0,0,0,10">
+                    <TextBlock Text="Updated At:" FontWeight="Bold" Width="150"/>
+                    <TextBlock x:Name="TxtUpdatedAt"/>
+                </StackPanel>
+
+                <!-- Description -->
+                <TextBlock Text="Description:" FontWeight="Bold" Margin="0,10,0,5"/>
+                <Border BorderBrush="Gray" BorderThickness="1" Padding="10" Background="WhiteSmoke">
+                    <TextBlock x:Name="TxtDescription" TextWrapping="Wrap" MinHeight="100"/>
+                </Border>
+            </StackPanel>
+        </ScrollViewer>
+
+        <!-- Bottom button -->
+        <StackPanel Grid.Row="2" 
+                    Orientation="Horizontal" 
+                    HorizontalAlignment="Right" 
+                    Margin="0,15,0,0">
+            
+            <Button x:Name="BtnActivityLog" 
+                    Content="Activity Log" 
+                    Width="120" 
+                    Height="35" 
+                    Margin="0,0,10,0"
+                    Click="BtnActivityLog_Click"/>
+            
+            <Button x:Name="BtnEdit" 
+                    Content="Edit" 
+                    Width="100" 
+                    Height="35" 
+                    Margin="0,0,10,0"
+                    Click="BtnEdit_Click"/>
+            <Button x:Name="BtnClose" 
+                    Content="Close" 
+                    Width="100" 
+                    Height="35"
+                    Click="BtnClose_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>

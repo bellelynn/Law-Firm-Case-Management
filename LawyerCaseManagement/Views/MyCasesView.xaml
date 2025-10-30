@@ -1,0 +1,91 @@
+﻿<Window x:Class="LawyerCaseManagement.MyCasesView"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Case Management System" Height="500" Width="800"
+        WindowStartupLocation="CenterScreen">
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!--Top Tab Navigation-->
+        <StackPanel Grid.Row="0" Orientation="Horizontal" Margin="0,0,0,10">
+            <Button Content="Case Search"
+                    FontWeight="Normal"
+                    Background="White"
+                    BorderBrush="Transparent"
+                    Padding="10,5" 
+                    Click="BtnCaseSearch_Click"/>
+            <Button Content="Case Management"
+                    FontWeight="Bold"
+                    Background="LightGray"
+                    BorderBrush="Black"
+                    BorderThickness="0 0 2 0"
+                    Padding="10,5" 
+                    Click="BtnCaseManagement_Click"/>
+        </StackPanel>
+
+        <!--Middle title + Create new button-->
+        <Grid Grid.Row="1" Margin="0,10,0,10">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+            <TextBlock Text="My Cases"
+                       Grid.Column="0"
+                       FontSize="24"
+                       FontWeight="Bold"
+                       HorizontalAlignment="Center"/>
+            <Button x:Name="BtnCreateCase"
+                    Content="Create New Case" 
+                    Grid.Column="1"
+                    Background="Black"
+                    Foreground="White"
+                    Margin="10,30,0,0"
+                    Width="120" 
+                    Height="30"
+                    HorizontalAlignment="Right"
+                    Click="BtnCreateCase_Click"/>
+        </Grid>
+
+        <!--Table + View Details-->
+        <Grid Grid.Row="2">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+            <DataGrid x:Name="CaseDataGrid"
+                      Grid.Row="0"
+                      AutoGenerateColumns="False"
+                      HeadersVisibility="Column"
+                      IsReadOnly="True"
+                      CanUserResizeRows="False"
+                      CanUserAddRows="False"
+                      AlternatingRowBackground="LightGray"
+                      Margin="0,10,0,20"
+                      MouseDoubleClick="CaseDataGrid_MouseDoubleClick">
+                <DataGrid.Columns>
+                    <DataGridTextColumn Header="Case ID" Binding="{Binding CaseId}" Width="80"/>
+                    <DataGridTextColumn Header="Case Name" Binding="{Binding Title}" Width="*"/>
+                    <DataGridTextColumn Header="Status" Binding="{Binding Status}" Width="120"/>
+                    <DataGridTextColumn Header="Type" Binding="{Binding CaseType}" Width="100"/>
+                </DataGrid.Columns>
+            </DataGrid>
+
+            <!--ViewDetail Button-->
+            <Button x:Name="BtnViewDetails"
+                    Content="View Details"
+                    Grid.Row="1"
+                    Width="120"
+                    Height="35"
+                    Background="Black"
+                    Foreground="White"
+                    FontWeight="Bold"                   
+                    HorizontalAlignment="Center"
+                    Margin="0,10,0,20"
+                    Click="BtnViewDetails_Click"/>
+        </Grid>
+    </Grid>
+</Window>

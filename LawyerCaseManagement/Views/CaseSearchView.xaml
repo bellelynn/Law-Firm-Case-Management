@@ -1,0 +1,85 @@
+﻿<Window x:Class="LawyerCaseManagement.CaseSearchView"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Case Management System" Height="500" Width="800"
+        WindowStartupLocation="CenterScreen">
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <!--顶部Tab导航-->
+        <StackPanel Grid.Row="0" Orientation="Horizontal" Margin="0,0,0,10">
+            <Button x:Name="CaseSearchButton"
+                    Content="Case Search"
+                    FontWeight="Bold"
+                    Background="LightGray"
+                    BorderBrush="Black"
+                    BorderThickness="0 0 2 0"
+                    Padding="10,5"
+                    Click="CaseSearchButton_Click"/>
+            <Button x:Name="CaseManagementButton"
+                    Content="Case Management"
+                    FontWeight="Normal"
+                    Background="White"
+                    BorderBrush="Transparent"
+                    Padding="10,5"
+                    Click="CaseManagementButton_Click"/>
+        </StackPanel>
+
+        <!--搜索区域-->
+        <StackPanel Grid.Row="1" Orientation="Horizontal" HorizontalAlignment="Center" Margin="50,40,0,0">
+            <TextBox x:Name="SearchBox" Width="250" Height="30"/>
+            <Button Content="Search" 
+                    Background="Black"
+                    Foreground="White"
+                    Margin="20,0,10,0"
+                    Width="80" Height="30"
+                    Click="SearchButton_Click"/>
+            <ComboBox x:Name="MyComboBox" Width="100" Height="30" Padding="15,8,0,0" SelectionChanged="ComboBox_SelectionChanged">
+                <ComboBoxItem Content="All Cases" IsSelected="True"/>
+                <ComboBoxItem Content="My Cases"/>
+            </ComboBox>
+        </StackPanel>
+
+        <!--表格区域-->
+        <Grid Grid.Row="2">
+            <Grid.RowDefinitions>
+                <RowDefinition Height="*"/>
+                <RowDefinition Height="Auto"/>
+            </Grid.RowDefinitions>
+            <DataGrid x:Name="CaseDataGrid"
+                      Grid.Row="0"
+                      AutoGenerateColumns="False"
+                      HeadersVisibility="Column"
+                      IsReadOnly="True"
+                      CanUserResizeRows="False"
+                      CanUserAddRows="False"
+                      AlternatingRowBackground="LightGray"
+                      Margin="0,30,0,20" 
+                      Grid.ColumnSpan="2"
+                      MouseDoubleClick="CaseDataGrid_MouseDoubleClick">
+                <DataGrid.Columns>
+                    <DataGridTextColumn Header="Case ID" Binding="{Binding CaseId}" Width="80"/>
+                    <DataGridTextColumn Header="Case Name" Binding="{Binding Title}" Width="*"/>
+                    <DataGridTextColumn Header="Lawyer" Binding="{Binding LawyerName}" Width="*"/>
+                </DataGrid.Columns>
+            </DataGrid>
+
+            <!--查看详情按钮-->
+            <Button x:Name="BtnViewDetails"
+                    Content="View Details"
+                    Grid.Row="1"
+                    Width="120"
+                    Height="35"
+                    Background="Black"
+                    Foreground="White"
+                    FontWeight="Bold"                   
+                    HorizontalAlignment="Center"
+                    Margin="0,10,0,20"
+                    Click="BtnViewDetails_Click"/>
+        </Grid>
+    </Grid>
+</Window>

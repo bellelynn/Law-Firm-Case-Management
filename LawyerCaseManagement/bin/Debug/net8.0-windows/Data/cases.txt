@@ -1,0 +1,18 @@
+﻿1,Smith v. Johnson,Contract dispute between two companies regarding breach of service agreement,Resolved,Civil,1,C20240001,Zhang Wei,2024-01-15 09:30:00,2025-10-20 18:40:21
+2,State v. Anderson,Criminal case regarding theft and burglary charges,UnderReview,Criminal,2,C20240002,Li Na,2024-01-17 10:00:00,2024-01-22 11:00:00
+3,Brown Family Estate,Estate planning and distribution case for deceased family member,Created,Civil,1,C20240003,Zhang Wei,2024-01-18 11:00:00,2024-01-18 11:00:00
+4,City v. Developers,Zoning violation case involving unauthorized construction,Resolved,Civil,3,C20240004,Wang Qiang,2024-01-19 09:00:00,2024-01-25 15:30:00
+5,State v. Martinez,Assault case with multiple charges pending,Closed,Criminal,2,C20240005,Li Na,2024-01-20 10:00:00,2024-01-28 16:00:00
+6,Tech Corp Merger,Corporate merger legal review and due diligence,InProgress,Civil,1,C20240006,Zhang Wei,2024-01-21 14:00:00,2024-01-23 09:00:00
+7,Johnson Divorce,Divorce settlement proceedings with custody issues,UnderReview,Civil,3,C20240007,Wang Qiang,2024-01-22 10:30:00,2024-01-24 14:00:00
+8,Wilson v. Insurance Co,Insurance claim dispute for property damage,InProgress,Civil,4,C20240008,Chen Ming,2024-01-23 08:30:00,2024-01-25 10:00:00
+9,State v. Thompson,Drug possession and distribution charges,InProgress,Criminal,2,C20240009,Li Na,2024-01-24 09:15:00,2024-01-26 13:30:00
+10,Green Tech Patent,Patent infringement case involving technology company,Created,Civil,1,C20240010,Zhang Wei,2024-01-25 11:00:00,2024-01-25 11:00:00
+11,Davis Employment Case,Wrongful termination and discrimination lawsuit,UnderReview,Civil,5,C20240011,Liu Jing,2024-01-26 10:00:00,2024-01-27 15:00:00
+12,State v. Roberts,Vehicular manslaughter case pending trial,InProgress,Criminal,2,C20240012,Li Na,2024-01-27 13:00:00,2024-01-29 09:00:00
+13,Miller Property Dispute,Boundary dispute between neighboring properties,Created,Civil,3,C20240013,Wang Qiang,2024-01-28 09:30:00,2024-01-28 09:30:00
+14,Corporate Fraud Investigation,Internal fraud investigation for multinational corporation,InProgress,Civil,4,C20240014,Chen Ming,2024-01-29 14:30:00,2024-01-30 11:00:00
+15,State v. Parker,Armed robbery case with multiple defendants,UnderReview,Criminal,2,C20240015,Li Na,2024-01-30 10:00:00,2024-02-01 14:00:00
+16,Stole case,1,Created,Criminal,1,C20250016,Zhang Wei,2025-10-20 18:41:00,2025-10-20 18:41:00
+17,Theft,Theft case was solved!,Closed,Civil,1,C20250017,Zhang Wei,2025-10-20 21:41:39,2025-10-20 21:51:16
+18,Homicide,Hard to solve,Created,Civil,1,C20250018,Zhang Wei,2025-10-20 21:52:12,2025-10-20 21:52:12

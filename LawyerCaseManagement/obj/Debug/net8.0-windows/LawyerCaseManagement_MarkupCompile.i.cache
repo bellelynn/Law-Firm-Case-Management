@@ -1,0 +1,20 @@
+﻿LawyerCaseManagement
+1.0.0.0
+
+winexe
+C#
+.cs
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\正式版本\LawyerCaseManagement(2)\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\
+LawyerCaseManagement
+none
+false
+TRACE;DEBUG;NET;NET8_0;NETCOREAPP;WINDOWS;WINDOWS7_0;NET5_0_OR_GREATER;NET6_0_OR_GREATER;NET7_0_OR_GREATER;NET8_0_OR_GREATER;NETCOREAPP3_0_OR_GREATER;NETCOREAPP3_1_OR_GREATER;WINDOWS7_0_OR_GREATER
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\正式版本\LawyerCaseManagement(2)\LawyerCaseManagement\LawyerCaseManagement\App.xaml
+8-2076453721
+3-99361856
+28132396984
+198-1588478740
+MainWindow.xaml;Views\ActivityLogView.xaml;Views\CaseDetailsView.xaml;Views\CaseSearchView.xaml;Views\CreateCaseView.xaml;Views\EditCaseView.xaml;Views\LoginWindow.xaml;Views\MyCasesView.xaml;
+
+False
+

@@ -1,0 +1,143 @@
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\MainWindow.g.cs
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\App.g.cs
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\LawyerCaseManagement_MarkupCompile.cache
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\LawyerCaseManagement_MarkupCompile.lref
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\LawyerCaseManagement\LawyerCaseManagement\bin\Debug\net8.0-windows\LawyerCaseManagement.exe
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\LawyerCaseManagement\LawyerCaseManagement\bin\Debug\net8.0-windows\LawyerCaseManagement.deps.json
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\LawyerCaseManagement\LawyerCaseManagement\bin\Debug\net8.0-windows\LawyerCaseManagement.runtimeconfig.json
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\LawyerCaseManagement\LawyerCaseManagement\bin\Debug\net8.0-windows\LawyerCaseManagement.dll
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\LawyerCaseManagement\LawyerCaseManagement\bin\Debug\net8.0-windows\LawyerCaseManagement.pdb
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\MainWindow.baml
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\LawyerCaseManagement.g.resources
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\LawyerCaseManagement.GeneratedMSBuildEditorConfig.editorconfig
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\LawyerCaseManagement.AssemblyInfoInputs.cache
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\LawyerCaseManagement.AssemblyInfo.cs
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\LawyerCaseManagement.csproj.CoreCompileInputs.cache
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\LawyerCaseManagement.dll
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\refint\LawyerCaseManagement.dll
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\LawyerCaseManagement.pdb
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\LawyerCaseManagement.genruntimeconfig.cache
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\ref\LawyerCaseManagement.dll
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\Views\CaseSearchView.baml
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\Views\LoginWindow.baml
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\Views\MyCasesView.baml
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\Views\CaseSearchView.g.cs
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\Views\LoginWindow.g.cs
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\Views\MyCasesView.g.cs
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\LawyerCaseManagement\LawyerCaseManagement\bin\Debug\net8.0-windows\Data\cases.txt
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\LawyerCaseManagement\LawyerCaseManagement\bin\Debug\net8.0-windows\Data\lawyers.txt
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\LawyerCaseManagement_Content.g.cs
+C:\Users\z\Downloads\LawyerCaseManagement\LawyerCaseManagement\bin\Debug\net8.0-windows\Data\cases.txt
+C:\Users\z\Downloads\LawyerCaseManagement\LawyerCaseManagement\bin\Debug\net8.0-windows\Data\lawyers.txt
+C:\Users\z\Downloads\LawyerCaseManagement\LawyerCaseManagement\bin\Debug\net8.0-windows\Data\activity_logs.txt
+C:\Users\z\Downloads\LawyerCaseManagement\LawyerCaseManagement\bin\Debug\net8.0-windows\LawyerCaseManagement.exe
+C:\Users\z\Downloads\LawyerCaseManagement\LawyerCaseManagement\bin\Debug\net8.0-windows\LawyerCaseManagement.deps.json
+C:\Users\z\Downloads\LawyerCaseManagement\LawyerCaseManagement\bin\Debug\net8.0-windows\LawyerCaseManagement.runtimeconfig.json
+C:\Users\z\Downloads\LawyerCaseManagement\LawyerCaseManagement\bin\Debug\net8.0-windows\LawyerCaseManagement.dll
+C:\Users\z\Downloads\LawyerCaseManagement\LawyerCaseManagement\bin\Debug\net8.0-windows\LawyerCaseManagement.pdb
+C:\Users\z\Downloads\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\Views\ActivityLogView.baml
+C:\Users\z\Downloads\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\Views\CaseDetailsView.baml
+C:\Users\z\Downloads\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\Views\CaseSearchView.baml
+C:\Users\z\Downloads\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\Views\CreateCaseView.baml
+C:\Users\z\Downloads\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\Views\EditCaseView.baml
+C:\Users\z\Downloads\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\Views\LoginWindow.baml
+C:\Users\z\Downloads\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\Views\MyCasesView.baml
+C:\Users\z\Downloads\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\MainWindow.g.cs
+C:\Users\z\Downloads\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\Views\ActivityLogView.g.cs
+C:\Users\z\Downloads\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\Views\CaseDetailsView.g.cs
+C:\Users\z\Downloads\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\Views\CaseSearchView.g.cs
+C:\Users\z\Downloads\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\Views\CreateCaseView.g.cs
+C:\Users\z\Downloads\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\Views\EditCaseView.g.cs
+C:\Users\z\Downloads\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\Views\LoginWindow.g.cs
+C:\Users\z\Downloads\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\Views\MyCasesView.g.cs
+C:\Users\z\Downloads\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\App.g.cs
+C:\Users\z\Downloads\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\LawyerCaseManagement_Content.g.cs
+C:\Users\z\Downloads\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\LawyerCaseManagement_MarkupCompile.cache
+C:\Users\z\Downloads\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\LawyerCaseManagement_MarkupCompile.lref
+C:\Users\z\Downloads\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\MainWindow.baml
+C:\Users\z\Downloads\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\LawyerCaseManagement.g.resources
+C:\Users\z\Downloads\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\LawyerCaseManagement.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\z\Downloads\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\LawyerCaseManagement.AssemblyInfoInputs.cache
+C:\Users\z\Downloads\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\LawyerCaseManagement.AssemblyInfo.cs
+C:\Users\z\Downloads\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\LawyerCaseManagement.csproj.CoreCompileInputs.cache
+C:\Users\z\Downloads\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\LawyerCaseManagement.dll
+C:\Users\z\Downloads\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\refint\LawyerCaseManagement.dll
+C:\Users\z\Downloads\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\LawyerCaseManagement.pdb
+C:\Users\z\Downloads\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\LawyerCaseManagement.genruntimeconfig.cache
+C:\Users\z\Downloads\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\ref\LawyerCaseManagement.dll
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\合作用\LawyerCaseManagement(1)\LawyerCaseManagement\LawyerCaseManagement\bin\Debug\net8.0-windows\Data\activity_logs.txt
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\合作用\LawyerCaseManagement(1)\LawyerCaseManagement\LawyerCaseManagement\bin\Debug\net8.0-windows\Data\cases.txt
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\合作用\LawyerCaseManagement(1)\LawyerCaseManagement\LawyerCaseManagement\bin\Debug\net8.0-windows\Data\lawyers.txt
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\合作用\LawyerCaseManagement(1)\LawyerCaseManagement\LawyerCaseManagement\bin\Debug\net8.0-windows\LawyerCaseManagement.exe
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\合作用\LawyerCaseManagement(1)\LawyerCaseManagement\LawyerCaseManagement\bin\Debug\net8.0-windows\LawyerCaseManagement.deps.json
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\合作用\LawyerCaseManagement(1)\LawyerCaseManagement\LawyerCaseManagement\bin\Debug\net8.0-windows\LawyerCaseManagement.runtimeconfig.json
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\合作用\LawyerCaseManagement(1)\LawyerCaseManagement\LawyerCaseManagement\bin\Debug\net8.0-windows\LawyerCaseManagement.dll
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\合作用\LawyerCaseManagement(1)\LawyerCaseManagement\LawyerCaseManagement\bin\Debug\net8.0-windows\LawyerCaseManagement.pdb
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\合作用\LawyerCaseManagement(1)\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\Views\ActivityLogView.baml
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\合作用\LawyerCaseManagement(1)\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\Views\CaseDetailsView.baml
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\合作用\LawyerCaseManagement(1)\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\Views\CaseSearchView.baml
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\合作用\LawyerCaseManagement(1)\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\Views\CreateCaseView.baml
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\合作用\LawyerCaseManagement(1)\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\Views\EditCaseView.baml
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\合作用\LawyerCaseManagement(1)\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\Views\LoginWindow.baml
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\合作用\LawyerCaseManagement(1)\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\Views\MyCasesView.baml
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\合作用\LawyerCaseManagement(1)\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\MainWindow.g.cs
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\合作用\LawyerCaseManagement(1)\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\Views\ActivityLogView.g.cs
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\合作用\LawyerCaseManagement(1)\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\Views\CaseDetailsView.g.cs
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\合作用\LawyerCaseManagement(1)\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\Views\CaseSearchView.g.cs
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\合作用\LawyerCaseManagement(1)\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\Views\CreateCaseView.g.cs
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\合作用\LawyerCaseManagement(1)\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\Views\EditCaseView.g.cs
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\合作用\LawyerCaseManagement(1)\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\Views\LoginWindow.g.cs
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\合作用\LawyerCaseManagement(1)\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\Views\MyCasesView.g.cs
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\合作用\LawyerCaseManagement(1)\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\App.g.cs
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\合作用\LawyerCaseManagement(1)\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\LawyerCaseManagement_Content.g.cs
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\合作用\LawyerCaseManagement(1)\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\LawyerCaseManagement_MarkupCompile.cache
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\合作用\LawyerCaseManagement(1)\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\LawyerCaseManagement_MarkupCompile.lref
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\合作用\LawyerCaseManagement(1)\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\MainWindow.baml
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\合作用\LawyerCaseManagement(1)\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\LawyerCaseManagement.g.resources
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\合作用\LawyerCaseManagement(1)\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\LawyerCaseManagement.GeneratedMSBuildEditorConfig.editorconfig
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\合作用\LawyerCaseManagement(1)\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\LawyerCaseManagement.AssemblyInfoInputs.cache
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\合作用\LawyerCaseManagement(1)\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\LawyerCaseManagement.AssemblyInfo.cs
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\合作用\LawyerCaseManagement(1)\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\LawyerCaseManagement.csproj.CoreCompileInputs.cache
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\合作用\LawyerCaseManagement(1)\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\LawyerCaseManagement.dll
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\合作用\LawyerCaseManagement(1)\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\refint\LawyerCaseManagement.dll
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\合作用\LawyerCaseManagement(1)\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\LawyerCaseManagement.pdb
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\合作用\LawyerCaseManagement(1)\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\LawyerCaseManagement.genruntimeconfig.cache
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\合作用\LawyerCaseManagement(1)\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\ref\LawyerCaseManagement.dll
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\正式版本\LawyerCaseManagement(2)\LawyerCaseManagement\LawyerCaseManagement\bin\Debug\net8.0-windows\Data\activity_logs.txt
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\正式版本\LawyerCaseManagement(2)\LawyerCaseManagement\LawyerCaseManagement\bin\Debug\net8.0-windows\Data\cases.txt
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\正式版本\LawyerCaseManagement(2)\LawyerCaseManagement\LawyerCaseManagement\bin\Debug\net8.0-windows\Data\lawyers.txt
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\正式版本\LawyerCaseManagement(2)\LawyerCaseManagement\LawyerCaseManagement\bin\Debug\net8.0-windows\LawyerCaseManagement.exe
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\正式版本\LawyerCaseManagement(2)\LawyerCaseManagement\LawyerCaseManagement\bin\Debug\net8.0-windows\LawyerCaseManagement.deps.json
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\正式版本\LawyerCaseManagement(2)\LawyerCaseManagement\LawyerCaseManagement\bin\Debug\net8.0-windows\LawyerCaseManagement.runtimeconfig.json
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\正式版本\LawyerCaseManagement(2)\LawyerCaseManagement\LawyerCaseManagement\bin\Debug\net8.0-windows\LawyerCaseManagement.dll
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\正式版本\LawyerCaseManagement(2)\LawyerCaseManagement\LawyerCaseManagement\bin\Debug\net8.0-windows\LawyerCaseManagement.pdb
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\正式版本\LawyerCaseManagement(2)\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\Views\ActivityLogView.baml
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\正式版本\LawyerCaseManagement(2)\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\Views\CaseDetailsView.baml
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\正式版本\LawyerCaseManagement(2)\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\Views\CaseSearchView.baml
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\正式版本\LawyerCaseManagement(2)\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\Views\CreateCaseView.baml
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\正式版本\LawyerCaseManagement(2)\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\Views\EditCaseView.baml
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\正式版本\LawyerCaseManagement(2)\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\Views\LoginWindow.baml
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\正式版本\LawyerCaseManagement(2)\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\Views\MyCasesView.baml
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\正式版本\LawyerCaseManagement(2)\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\MainWindow.g.cs
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\正式版本\LawyerCaseManagement(2)\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\Views\ActivityLogView.g.cs
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\正式版本\LawyerCaseManagement(2)\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\Views\CaseDetailsView.g.cs
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\正式版本\LawyerCaseManagement(2)\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\Views\CaseSearchView.g.cs
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\正式版本\LawyerCaseManagement(2)\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\Views\CreateCaseView.g.cs
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\正式版本\LawyerCaseManagement(2)\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\Views\EditCaseView.g.cs
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\正式版本\LawyerCaseManagement(2)\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\Views\LoginWindow.g.cs
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\正式版本\LawyerCaseManagement(2)\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\Views\MyCasesView.g.cs
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\正式版本\LawyerCaseManagement(2)\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\App.g.cs
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\正式版本\LawyerCaseManagement(2)\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\LawyerCaseManagement_Content.g.cs
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\正式版本\LawyerCaseManagement(2)\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\LawyerCaseManagement_MarkupCompile.cache
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\正式版本\LawyerCaseManagement(2)\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\LawyerCaseManagement_MarkupCompile.lref
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\正式版本\LawyerCaseManagement(2)\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\MainWindow.baml
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\正式版本\LawyerCaseManagement(2)\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\LawyerCaseManagement.g.resources
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\正式版本\LawyerCaseManagement(2)\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\LawyerCaseManagement.GeneratedMSBuildEditorConfig.editorconfig
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\正式版本\LawyerCaseManagement(2)\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\LawyerCaseManagement.AssemblyInfoInputs.cache
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\正式版本\LawyerCaseManagement(2)\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\LawyerCaseManagement.AssemblyInfo.cs
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\正式版本\LawyerCaseManagement(2)\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\LawyerCaseManagement.csproj.CoreCompileInputs.cache
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\正式版本\LawyerCaseManagement(2)\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\LawyerCaseManagement.dll
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\正式版本\LawyerCaseManagement(2)\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\refint\LawyerCaseManagement.dll
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\正式版本\LawyerCaseManagement(2)\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\LawyerCaseManagement.pdb
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\正式版本\LawyerCaseManagement(2)\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\LawyerCaseManagement.genruntimeconfig.cache
+E:\孙雨晗\课业\研究生\课程\32998 Application Development with .NET .NET Application Development\ass 2\正式版本\LawyerCaseManagement(2)\LawyerCaseManagement\LawyerCaseManagement\obj\Debug\net8.0-windows\ref\LawyerCaseManagement.dll

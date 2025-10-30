@@ -1,0 +1,55 @@
+﻿1,1,Created,Case created and assigned to Zhang Wei,Zhang Wei,2024-01-15 09:30:00
+2,1,Updated,Initial client meeting completed and documents collected,Zhang Wei,2024-01-16 14:20:00
+3,1,NoteAdded,Client provided additional contract documentation,Zhang Wei,2024-01-17 10:00:00
+4,1,StatusChanged,Status changed from Created to InProgress,Zhang Wei,2024-01-18 09:15:00
+5,1,DocumentAdded,Added original service agreement contract,Zhang Wei,2024-01-19 11:30:00
+6,1,MeetingScheduled,Scheduled mediation meeting for January 25th,Zhang Wei,2024-01-20 14:30:00
+7,2,Created,Criminal case opened for theft investigation,Li Na,2024-01-17 10:00:00
+8,2,Updated,Police report and evidence collected,Li Na,2024-01-18 13:00:00
+9,2,NoteAdded,Met with defendant and discussed defense strategy,Li Na,2024-01-19 15:00:00
+10,2,StatusChanged,Case moved to UnderReview for prosecution evaluation,Li Na,2024-01-22 11:00:00
+11,3,Created,Estate case initiated for Brown family,Zhang Wei,2024-01-18 11:00:00
+12,3,DocumentAdded,Will and testament documents received,Zhang Wei,2024-01-18 14:00:00
+13,4,Created,Zoning violation case filed against developers,Wang Qiang,2024-01-19 09:00:00
+14,4,CourtHearing,First court hearing scheduled for January 23rd,Wang Qiang,2024-01-20 10:00:00
+15,4,Updated,Settlement negotiations initiated with city officials,Wang Qiang,2024-01-22 14:00:00
+16,4,StatusChanged,Case moved to Resolved after successful settlement,Wang Qiang,2024-01-25 15:30:00
+17,5,Created,Assault case opened with multiple charges,Li Na,2024-01-20 10:00:00
+18,5,Updated,Reviewed evidence and witness statements,Li Na,2024-01-21 09:30:00
+19,5,CourtHearing,Preliminary hearing held at district court,Li Na,2024-01-23 10:00:00
+20,5,StatusChanged,Case moved to Closed after plea agreement accepted,Li Na,2024-01-28 16:00:00
+21,6,Created,Tech Corp merger review case initiated,Zhang Wei,2024-01-21 14:00:00
+22,6,DocumentAdded,Merger agreement and financial documents received,Zhang Wei,2024-01-22 09:00:00
+23,6,MeetingScheduled,Due diligence meeting with corporate counsel,Zhang Wei,2024-01-23 09:00:00
+24,7,Created,Divorce proceedings initiated for Johnson family,Wang Qiang,2024-01-22 10:30:00
+25,7,NoteAdded,Initial custody evaluation scheduled,Wang Qiang,2024-01-23 11:00:00
+26,7,StatusChanged,Case moved to UnderReview for mediation consideration,Wang Qiang,2024-01-24 14:00:00
+27,8,Created,Insurance claim dispute case opened,Chen Ming,2024-01-23 08:30:00
+28,8,DocumentAdded,Insurance policy and claim denial letter received,Chen Ming,2024-01-24 10:00:00
+29,8,Updated,Sent demand letter to insurance company,Chen Ming,2024-01-25 10:00:00
+30,9,Created,Drug possession case opened for Thompson,Li Na,2024-01-24 09:15:00
+31,9,Updated,Evidence review and lab reports analyzed,Li Na,2024-01-25 13:00:00
+32,9,NoteAdded,Defense strategy meeting with client completed,Li Na,2024-01-26 13:30:00
+33,10,Created,Patent infringement case initiated,Zhang Wei,2024-01-25 11:00:00
+34,11,Created,Employment discrimination case filed,Liu Jing,2024-01-26 10:00:00
+35,11,DocumentAdded,Employment records and email correspondence received,Liu Jing,2024-01-27 09:00:00
+36,11,StatusChanged,Case moved to UnderReview for settlement discussion,Liu Jing,2024-01-27 15:00:00
+37,12,Created,Vehicular manslaughter case opened,Li Na,2024-01-27 13:00:00
+38,12,Updated,Accident reconstruction report reviewed,Li Na,2024-01-28 10:00:00
+39,12,CourtHearing,Arraignment scheduled for February 5th,Li Na,2024-01-29 09:00:00
+40,13,Created,Property boundary dispute case filed,Wang Qiang,2024-01-28 09:30:00
+41,14,Created,Corporate fraud investigation initiated,Chen Ming,2024-01-29 14:30:00
+42,14,Updated,Initial forensic accounting review completed,Chen Ming,2024-01-30 11:00:00
+43,15,Created,Armed robbery case with multiple defendants,Li Na,2024-01-30 10:00:00
+44,15,Updated,Witness statements and surveillance footage reviewed,Li Na,2024-01-31 14:00:00
+45,15,StatusChanged,Case moved to UnderReview pending grand jury decision,Li Na,2024-02-01 14:00:00
+46,1,Updated,Status changed from 'InProgress' to 'Created',Zhang Wei,2025-10-20 18:39:40
+47,1,Updated,Status changed from 'Created' to 'Resolved',Zhang Wei,2025-10-20 18:39:56
+48,1,Updated,Case Type changed from 'Civil' to 'Criminal',Zhang Wei,2025-10-20 18:40:15
+49,1,Updated,Case Type changed from 'Criminal' to 'Civil',Zhang Wei,2025-10-20 18:40:21
+50,16,Created,Case created by Zhang Wei,Zhang Wei,2025-10-20 18:41:00
+51,17,Created,Case created by Zhang Wei,Zhang Wei,2025-10-20 21:41:39
+52,17,Updated,Status changed from 'Created' to 'Closed'; Description updated,Zhang Wei,2025-10-20 21:42:19
+53,17,Updated,Description updated,Zhang Wei,2025-10-20 21:42:27
+54,17,Updated,Description updated,Zhang Wei,2025-10-20 21:51:16
+55,18,Created,Case created by Zhang Wei,Zhang Wei,2025-10-20 21:52:12
